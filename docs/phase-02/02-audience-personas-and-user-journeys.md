@@ -1,0 +1,32 @@
+﻿# 02 · Audience personas and user journeys
+
+## Priority and evidence
+
+Treat these personas as planning hypotheses informed by the Phase 01 research and available project evidence. Small creative and digital agencies are the sharpest opening audience because they can commission a bounded frontend scope. Project-fit SMEs and startups are the second thread. Creative brands may arrive directly or through agencies. International is a delivery context across these audiences. Confirm timezone overlap during discovery and make email usable for asynchronous enquiries. [Phase 01 audience research](../phase-01/03-target-audience-research.md) · [Résumé evidence](../phase-01/01-project-discovery.md)
+
+| Persona | Objectives and common problems | Technical knowledge and decision factors |
+|---|---|---|
+| **A · Business owner** | Launch a credible business site, replace a dated website, or give a campaign a focused destination. Prospects may struggle to understand the offer or take the next step from a phone. | Typically outcome-led. Compares relevant examples, scope, operating responsibilities, timing and the clarity of the quote. Explain what they will need to supply in plain language. |
+| **B · Startup founder** | Ship a marketing site, test a product interface or add a defined frontend workflow. Designs, APIs and deadlines may be evolving. | Mixed, from commercial founder to engineering lead. Judges readiness, ownership, staged review, interface quality and fit with the team’s existing stack. |
+| **C · Agency owner or producer** | Add freelance implementation capacity for a client build, campaign or bounded feature. Needs delivery that matches design intent and fits the agency’s approvals. | Often comfortable with designs, component systems and APIs. Reviews role credits, responsive examples, collaboration workflow, dependencies and handoff before introducing a freelancer to the team. |
+| **D · Creative brand lead** | Commission a distinctive site, product viewer, motion treatment or interactive story. Needs a visual experience that preserves navigation and access to content. | Often design-literate with variable technical knowledge. Judges visual restraint, device behavior, approvals for content and motion, and what the experience offers visitors. |
+
+| Persona | Hiring concerns, trust requirements and objections | Relevant offer and evidence | Contact, CTA and next step |
+|---|---|---|---|
+| **A** | “Will it work on phones? Who supplies content and updates the site?” Use an approved Dcodetech example to show how visitors find information. Explain scoped deliverables and handoff in Working together. Address price and timing in the FAQ without promising a fixed quote or schedule. | Website and landing page development. Dcodetech shows course discovery and reusable navigation as an explicitly credited BrightWave internship contribution. | **Discuss a project**. Prefers plain email or the draft helper with an existing URL, goal and optional target date. |
+| **B** | “Can this work with what we've built? Who owns the API?” Show where frontend responsibilities end, name the data and design prerequisites, and describe staged review of core flows. | Product interfaces and dashboards. The BrightWave Real Estate CRM shows multistep interface work. FoodieDelight shows simulated checkout and persistence. | **Discuss a similar project** from a case study. Email with a short product brief, required workflow and API readiness. |
+| **C** | “What exactly did you own? Will review and handoff fit our process?” Use accurate role labels, the résumé-backed pull request and review experience, and one technical decision with an accessible artifact. | Agency frontend support. CRM and Dcodetech demonstrate responsive interfaces and reusable components. Royal Regency demonstrates a bounded interaction when the case can be published. | **Discuss a project** from the header or an agency scope link. Email with designs, delivery date, team responsibilities and the part that needs implementation. |
+| **D** | “Will 3D slow the site down or hurt mobile use?” Show one manageable interaction, its still fallback, and the visitor task it supports. Avoid promising a performance result before testing with the approved assets. | Interactive web experiences. Royal Regency demonstrates panoramic exploration and hotspot interaction subject to publication rights. Machined Fold, once validated, demonstrates the portfolio’s interaction principles. | **Discuss a similar project** from Royal Regency or **Discuss a project** from Services. Email with reference links, device needs, assets and the action the visual should support. |
+
+## Journey maps and recovery paths
+
+| Persona and entry | Ideal path | Qualification signal | Recovery |
+|---|---|---|---|
+| **A · Homepage referral or search** | Hero → selected work → Dcodetech → business-site service → FAQ → enquiry | Business or existing URL, visitor problem, requested next step and a rough launch window if known. | Read a service summary and reach email directly if the relevant case awaits approval. |
+| **B · Shared CRM link** | CRM summary and contribution → workflow evidence → frontend service → enquiries | One workflow to build, current design and API status, project stage. | Short text-first case with approved attribution, then the same contact path. |
+| **C · Homepage referral or shared work** | Hero or case detail → role and scope → working together → enquiry | A defined implementation task, assets or design link, timing and team ownership. | Header contact routes to the enquiry section from any case. An agreed project handoff can be scoped later if availability is unknown. |
+| **D · Homepage or Royal Regency** | Offer → optional Machined Fold → Royal Regency capabilities → interactive service → enquiry | Desired visitor interaction, media or assets, devices and whether the site also needs a redesign. | No WebGL required. Keep a still, readable work summaries and the same enquiry actions. |
+
+## Review tasks
+
+Ask one or more representatives from each audience to state the offer in their own words, find relevant proof, then explain what will happen when they choose the contact action. Record first wrong turns, missing evidence and objections. Ask whether a case study clearly credits individual work. Treat draft or mail clicks as intent signals. A qualified enquiry requires a received message with enough context to evaluate fit.

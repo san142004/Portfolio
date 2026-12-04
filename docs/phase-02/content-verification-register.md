@@ -1,0 +1,24 @@
+﻿# Content verification register
+
+“Verified in the résumé” means the supplied first-party record supports the statement. It does not independently establish authorship rights, client relationships or business impact. Hold unapproved third-party names and artifacts out of public pages, metadata and work links. If the case lacks clearance, omit the route and keep relevant general capability copy. A generic case requires explicit clearance for its facts and any derivative visuals.
+
+| ID | Status | Item and evidence | Approval or next action |
+|---|---|---|---|
+| V01 | Verified first-party | Sanchit Pawar, Thane, Maharashtra, India. Frontend Developer Intern, BrightWave Software, July–September 2026. Résumé documents modular UI, REST APIs, data tables, validation and GitHub collaboration. | Use verified title and dates. Clear employer naming in public project credits. |
+| V02 | Verified first-party | Mumbai University B.Sc. IT, 2025. NetTech India Full Stack Python certification, November 2025–May 2026. React, Next.js, TypeScript, Three.js and other skills listed in Phase 01. | Keep Python as training/basic backend skill. |
+| V03 | Verified first-party | CRM and Dcodetech interface work credited under the BrightWave internship. | Use internship attribution when approved for publication. |
+| V04 | Verified first-party | Royal Regency panorama, camera and raycast hotspot implementation. FoodieDelight menu, cart, invoice and simulated localStorage order flow. | Separate documented contribution from engagement classification. |
+| V05 | Source match / prior checks | Email sanchitpawar53@gmail.com, phone and GitHub/LinkedIn identities appear in both sources. Legacy URL returned 200. Résumé URL returned 404. LinkedIn blocked automated access. | Public email is the proposed first contact. Test inbox receipt before launch, verify profile reachability and correct the résumé link. |
+| D01 | Draft marketing copy | Selected headline, support line, service taxonomy and first-person copy. Includes founder, direct business and agency examples. | Approve copy and offer boundaries. Availability, fixed deadlines, maintenance and pricing appear only once confirmed. |
+| D02 | Draft marketing copy | Four-step engagement process and optional local enquiry helper. | Approve process and qualification questions. A draft does not indicate a sent message. |
+| U01 | Unverified claim | FoodieDelight legacy card lists React. Résumé lists JavaScript, HTML5, CSS3 and LocalStorage API. | Omit React until source or project owner confirms. Keep payment and fulfilment claims out. |
+| U02 | Unverified claim | Royal Regency and FoodieDelight commercial status, team boundaries, ownership and collaborator names. No independently verified performance, revenue, bookings, rankings or endorsements. | Resolve before labeling client, solo or personal work. Omit metrics and testimonials without evidence and consent. |
+| P01 | Required permissions | BrightWave and project naming, CRM and Dcodetech media, anonymized workflow, third-party testimonial content. | Obtain employer and any applicable project owner approval. Remove sensitive customer, lead and verification data. |
+| P02 | Required permissions | Royal Regency name, branding, panoramas and screenshots. Confirm FoodieDelight screenshot redistribution and credits. | Ask Sanchit and relevant rights holders. Recheck public demo and canonically link only approved destinations. |
+| A01 | Missing assets | Approved Machined Fold still, final wordmark/favicon, share cards, authorized real project captures or approved diagrams. | Obtain or create originals with provenance. Keep visual concept art labeled. |
+| A02 | Optional assets | Approved portrait, captioned demonstration video and updated public résumé. | Confirm privacy, release consent, licensing and source quality. Correct résumé URL before sharing. |
+| C01 | Contact confirmation | WhatsApp enrollment and publication consent, preferred phone visibility, LinkedIn reachability and email inbox delivery. | Confirm with Sanchit and seek permission for any outbound test or service connection. |
+| B01 | Business decision | Production domain, availability, timezone overlap, handoff scope, support terms, revision limits, quote process, budget field and timelines. | Confirm before writing public commitments. No fixed prices in proposed launch copy. |
+| B02 | Business decision | Optional managed form, retention, consent, privacy requirements, spam controls, scheduling and tracking. | Email and local helper first. Defer form services until destination, privacy and receipt have been validated. |
+
+Sources: [Phase 01 résumé evidence](../phase-01/01-project-discovery.md) · [Legacy audit and URL checks](../phase-01/02-existing-portfolio-audit.md) · [Project drafts](08-project-showcase-and-case-studies.md) · [Asset inventory](15-visual-asset-inventory.md)

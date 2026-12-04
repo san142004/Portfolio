@@ -1,0 +1,37 @@
+﻿# 03 Target audience research
+
+## Priority recommendation
+
+Lead with **small creative and digital agencies that need scoped frontend implementation**. Agency producers and technical leads can recognize the relevance of React and Next.js, responsive interface work, and a live WebGL demonstration. They can also commission a bounded deliverable such as a Figma-to-frontend build, landing page, or isolated interaction. Small and midsize businesses with an identifiable website or workflow problem are the second audience. Include startups with a design, API, or clear scope in this group. Treat local versus international as a delivery context across both priorities.
+
+This is a qualitative priority based on scope fit and available proof. Contra presents case studies, services, deliverables, and tool fit as ways to evaluate an independent. Webflow makes service, budget, and location searchable in its own partner directory. Both patterns suggest giving visitors enough information to assess fit independently. [Contra buyer guide](https://client-help.contra.com/en/articles/9708223-full-guide-to-using-discover-on-contra) · [Webflow Certified Partners](https://webflow.com/certified-partners)
+
+## Segments, questions, and proof
+
+| Segment and priority | Typical buying trigger | Likely concerns and decision factors | Proof to show first | Likely first contact to test |
+| --- | --- | --- | --- | --- |
+| Creative agencies, primary | A designed site needs production frontend and one polished interaction | Does the interaction match the design intent? Can the project run well on mobile? Who owns each deliverable? | Royal Regency scope and camera/hotspot approach, the portfolio's optional WebGL demonstration, responsive evidence | Short email with a project brief, screen designs, and target date |
+| Digital marketing agencies, primary | A campaign needs a responsive launch page or existing pages need frontend capacity | Can development fit the launch window? Can the agency retain ownership of copy, tracking, and approvals? | Dcodetech course-discovery UI, example of a reusable pattern, discovery questions for dependencies | Email and a URL or design link |
+| Product teams requiring frontend support, primary when scope is bounded | A React interface, dashboard, or workflow needs implementation | Design fidelity, API dependencies, UI states, contribution boundaries, handoff | Real Estate CRM contribution, explained with workflow and role notes | Technical email or a brief with UI and API readiness |
+| Small and midsize businesses, secondary | Visitors struggle to understand services, complete steps, or enquire | What will be delivered, which inputs are needed, who owns the site and updates, and how cost is determined | A comparable website case study, visible mobile evidence, short scope discussion | Email or enquiry form |
+| Startup founders, secondary | A launch, validation page, or a defined product workflow needs implementation | Speed to launch, capacity, next steps after handoff, readiness of designs and APIs | FoodieDelight demo or CRM workflow plus an explicit scope outline | Email with a goal and current stage |
+| Local businesses, secondary within SMEs | A referral or outdated website creates demand for a clearer site | Trust in the person, launch cost, editing after delivery, and ease of contact | A real site on mobile, personal name and Thane location, clear contact | Email first. WhatsApp is a testable preference after account verification |
+| Redesign buyers, secondary within SMEs or agencies | Mobile friction or confusing pages impede discovery or enquiries | Migration and content ownership, preserving important URLs, approvals, and realistic outcomes | Current-state audit followed by approved scope, screenshots or real examples, clear boundaries | Email with existing URL and the main task visitors struggle with |
+| Landing-page buyers, primary through agencies and secondary direct | Upcoming campaign or new service launch | Form destination, reusable sections, asset readiness, timely feedback, and deadline | Focused examples and a campaign intake that asks for offer, traffic source, assets, and date | Email with a campaign brief or short form |
+| International clients, cross-segment | A referral or portfolio review identifies a relevant independent | Async collaboration, time-zone overlap, scope and ownership, invoicing expectations | Public email, place of work, project evidence, and verified scheduling and handoff details when available | Email by default. Confirm whether a call is useful during discovery |
+
+These are working hypotheses from purchasing flows and the brief. Upwork's guidance asks buyers to clarify scope, review portfolios, and share existing design assets. Malt's matching explanation lists skill, title, rate, and location among its inputs. Interviews with prospective clients would help determine how closely these examples match Sanchit's audience. [Upwork hiring guide](https://www.upwork.com/hire/web-designers/how-to-hire/) · [Malt project matching](https://help.malt.com/hc/en-150/articles/29534878703506-How-do-opportunities-work-for-freelancers)
+
+## Handle objections with evidence
+
+- **“Have you built something relevant?”** Lead with the matching case study and a specific decision, such as giving visitors control of the view in a room tour or representing steps in a CRM workflow. Give agencies access to details without requiring a call.
+- **“What part did you do?”** Put the role beneath each project title. The résumé attributes CRM and Dcodetech to the BrightWave internship and describes implementation on Royal Regency and FoodieDelight. Confirm the latter projects’ engagement model and any shared ownership before publishing credits. Use the FoodieDelight demo as evidence of its simulated ordering flow.
+- **“Will this fit my team?”** Explain what a scope discussion will establish about designs, content, APIs, approvals, timeline, and handoff. Publish availability, timing, or working hours only when confirmed.
+- **“How much will it cost?”** Explain that scope determines a quote. Ask for a budget range as optional context if the owner wants it. Agree any minimum engagement privately before publishing a number.
+- **“Can I reach a real person?”** Put the email shared by the résumé and legacy portfolio in plain sight. Use the matching GitHub profile as supporting evidence. Confirm the WhatsApp account and preferred public use before offering it. Use approved demos and accurate internship credits to show experience.
+
+Buyers need access to proof, practical commercial details, and contact options at different stages of a B2B decision. The cited Nielsen Norman Group page is a public research report overview and does not provide complete study findings. [Nielsen Norman Group B2B research overview](https://www.nngroup.com/reports/b2b-websites-usability/)
+
+## Validate before treating this as fact
+
+Ask two agency producers or leads and two owners/founders with current projects to review the hero and one relevant case study. Ask each to describe who Sanchit is, which project they would open, what would prevent a referral, and how they would enquire. Observe whether participants locate the role labels and email without prompts. Use the small discovery sample to identify language and navigation problems. After launch, compare the share of genuine enquiries that contain an identifiable project need and usable reply details, and log recurring questions before expanding services or form fields.
