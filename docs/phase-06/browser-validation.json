@@ -1,0 +1,217 @@
+{
+  "origin": "http://127.0.0.1:4178",
+  "checkedAt": "2026-12-04T12:37:28.479Z",
+  "viewports": [
+    {
+      "label": "desktop-1440",
+      "width": 1440,
+      "height": 900,
+      "home": {
+        "overflow": false,
+        "scrollWidth": 1425,
+        "clientWidth": 1425,
+        "heroHeading": "Frontend development for agencies and growing businesses.",
+        "workHeading": "Selected work",
+        "featuredTitle": "FoodieDelight",
+        "workOpacity": "0.9999",
+        "imageSrc": "foodiedelight-showcase-1280.avif",
+        "imageLoaded": true,
+        "imageNaturalWidth": 1280,
+        "imageNaturalHeight": 657,
+        "displayLoaded": true,
+        "bodyLoaded": true,
+        "hasUnclearedStrings": false
+      },
+      "caseStudy": {
+        "overflow": false,
+        "title": "FoodieDelight Ordering Demo · Sanchit Pawar",
+        "h1": "FoodieDelight",
+        "imgLoaded": true,
+        "ogImage": "/assets/social/og-foodiedelight-1200x630.png",
+        "hasJsonLd": true,
+        "demoHref": "https://delicate-cascaron-68c60c.netlify.app/",
+        "navWorkActive": true,
+        "hasReactClaim": false,
+        "hasUnclearedStrings": false
+      }
+    },
+    {
+      "label": "desktop-1920",
+      "width": 1920,
+      "height": 1080,
+      "home": {
+        "overflow": false,
+        "scrollWidth": 1905,
+        "clientWidth": 1905,
+        "heroHeading": "Frontend development for agencies and growing businesses.",
+        "workHeading": "Selected work",
+        "featuredTitle": "FoodieDelight",
+        "workOpacity": "1",
+        "imageSrc": "foodiedelight-showcase-1280.avif",
+        "imageLoaded": true,
+        "imageNaturalWidth": 1280,
+        "imageNaturalHeight": 657,
+        "displayLoaded": true,
+        "bodyLoaded": true,
+        "hasUnclearedStrings": false
+      },
+      "caseStudy": {
+        "overflow": false,
+        "title": "FoodieDelight Ordering Demo · Sanchit Pawar",
+        "h1": "FoodieDelight",
+        "imgLoaded": true,
+        "ogImage": "/assets/social/og-foodiedelight-1200x630.png",
+        "hasJsonLd": true,
+        "demoHref": "https://delicate-cascaron-68c60c.netlify.app/",
+        "navWorkActive": true,
+        "hasReactClaim": false,
+        "hasUnclearedStrings": false
+      }
+    },
+    {
+      "label": "desktop-1024",
+      "width": 1024,
+      "height": 900,
+      "home": {
+        "overflow": false,
+        "scrollWidth": 1009,
+        "clientWidth": 1009,
+        "heroHeading": "Frontend development for agencies and growing businesses.",
+        "workHeading": "Selected work",
+        "featuredTitle": "FoodieDelight",
+        "workOpacity": "1",
+        "imageSrc": "foodiedelight-showcase-1280.avif",
+        "imageLoaded": true,
+        "imageNaturalWidth": 1280,
+        "imageNaturalHeight": 657,
+        "displayLoaded": true,
+        "bodyLoaded": true,
+        "hasUnclearedStrings": false
+      },
+      "caseStudy": {
+        "overflow": false,
+        "title": "FoodieDelight Ordering Demo · Sanchit Pawar",
+        "h1": "FoodieDelight",
+        "imgLoaded": true,
+        "ogImage": "/assets/social/og-foodiedelight-1200x630.png",
+        "hasJsonLd": true,
+        "demoHref": "https://delicate-cascaron-68c60c.netlify.app/",
+        "navWorkActive": true,
+        "hasReactClaim": false,
+        "hasUnclearedStrings": false
+      }
+    },
+    {
+      "label": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "home": {
+        "overflow": false,
+        "scrollWidth": 753,
+        "clientWidth": 753,
+        "heroHeading": "Frontend development for agencies and growing businesses.",
+        "workHeading": "Selected work",
+        "featuredTitle": "FoodieDelight",
+        "workOpacity": "1",
+        "imageSrc": "foodiedelight-showcase-1280.avif",
+        "imageLoaded": true,
+        "imageNaturalWidth": 1280,
+        "imageNaturalHeight": 657,
+        "displayLoaded": true,
+        "bodyLoaded": true,
+        "hasUnclearedStrings": false
+      },
+      "caseStudy": {
+        "overflow": false,
+        "title": "FoodieDelight Ordering Demo · Sanchit Pawar",
+        "h1": "FoodieDelight",
+        "imgLoaded": true,
+        "ogImage": "/assets/social/og-foodiedelight-1200x630.png",
+        "hasJsonLd": true,
+        "demoHref": "https://delicate-cascaron-68c60c.netlify.app/",
+        "navWorkActive": true,
+        "hasReactClaim": false,
+        "hasUnclearedStrings": false
+      }
+    },
+    {
+      "label": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "home": {
+        "overflow": false,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "heroHeading": "Frontend development for agencies and growing businesses.",
+        "workHeading": "Selected work",
+        "featuredTitle": "FoodieDelight",
+        "workOpacity": "1",
+        "imageSrc": "foodiedelight-showcase-760.avif",
+        "imageLoaded": true,
+        "imageNaturalWidth": 760,
+        "imageNaturalHeight": 390,
+        "displayLoaded": true,
+        "bodyLoaded": true,
+        "hasUnclearedStrings": false
+      },
+      "caseStudy": {
+        "overflow": false,
+        "title": "FoodieDelight Ordering Demo · Sanchit Pawar",
+        "h1": "FoodieDelight",
+        "imgLoaded": true,
+        "ogImage": "/assets/social/og-foodiedelight-1200x630.png",
+        "hasJsonLd": true,
+        "demoHref": "https://delicate-cascaron-68c60c.netlify.app/",
+        "navWorkActive": true,
+        "hasReactClaim": false,
+        "hasUnclearedStrings": false
+      }
+    },
+    {
+      "label": "narrow-320",
+      "width": 320,
+      "height": 860,
+      "home": {
+        "overflow": false,
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "heroHeading": "Frontend development for agencies and growing businesses.",
+        "workHeading": "Selected work",
+        "featuredTitle": "FoodieDelight",
+        "workOpacity": "1",
+        "imageSrc": "foodiedelight-showcase-760.avif",
+        "imageLoaded": true,
+        "imageNaturalWidth": 760,
+        "imageNaturalHeight": 390,
+        "displayLoaded": true,
+        "bodyLoaded": true,
+        "hasUnclearedStrings": false
+      },
+      "caseStudy": {
+        "overflow": false,
+        "title": "FoodieDelight Ordering Demo · Sanchit Pawar",
+        "h1": "FoodieDelight",
+        "imgLoaded": true,
+        "ogImage": "/assets/social/og-foodiedelight-1200x630.png",
+        "hasJsonLd": true,
+        "demoHref": "https://delicate-cascaron-68c60c.netlify.app/",
+        "navWorkActive": true,
+        "hasReactClaim": false,
+        "hasUnclearedStrings": false
+      }
+    }
+  ],
+  "navigationFlows": {
+    "scrolledToWork": {
+      "hash": "#work",
+      "top": 47
+    },
+    "returnedToWorkTop": 28
+  },
+  "bundleSafety": {
+    "scannedFiles": 34,
+    "restrictedHits": []
+  },
+  "reducedMotionVerified": true,
+  "consoleErrors": []
+}

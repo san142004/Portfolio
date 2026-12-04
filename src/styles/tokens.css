@@ -1,0 +1,83 @@
+/*
+ * Obsidian Chrome / Obsidian Editorial design tokens
+ * Authoritative source: docs/phase-03/05-color-system.md,
+ * 06-typography-system.md, 11-responsive-design-strategy.md,
+ * 12-component-design-system.md, 13-motion-design-specification.md
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* Surface & background tokens */
+  --surface-canvas: #101211;
+  --surface-secondary: #1b1f1b;
+  --surface-raised: #252a25;
+
+  /* Typography & ink tokens */
+  --ink-primary: #f4f2ed;
+  --ink-secondary: #d4d9d0;
+  --ink-muted: #b3b9b1;
+  --ink-on-accent: #101211;
+  --ink-disabled: #8f998a;
+
+  /* Border & stroke tokens */
+  --border-divider: #343b34;
+  --border-control: #6d786b;
+  --border-control-hover: #b3b9b1;
+
+  /* Interactive accent & feedback tokens */
+  --accent-primary: #c7f36a;
+  --accent-primary-hover: #d7ff95;
+  --accent-primary-active: #acd953;
+  --status-error: #ffbaaf;
+  --status-confirmation: #b8e4ad;
+
+  /* 3D / material reference tokens */
+  --chrome-silver: #bec7c3;
+  --chrome-key: #eff1ec;
+  --chrome-shadow: #323c36;
+
+  /* Typography families */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --font-body: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+
+  /* Layout & radius */
+  --container-max: 1440px;
+  --radius-control: 4px;
+  --radius-media: 2px;
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 3px;
+
+  /* Motion foundation */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 120ms;
+  --duration-pointer: 160ms;
+  --duration-reveal: 240ms;
+  --duration-settle: 300ms;
+}
+
+@theme {
+  --color-canvas: var(--surface-canvas);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-surface-raised: var(--surface-raised);
+  --color-ink-primary: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-on-accent: var(--ink-on-accent);
+  --color-ink-disabled: var(--ink-disabled);
+  --color-divider: var(--border-divider);
+  --color-control: var(--border-control);
+  --color-control-hover: var(--border-control-hover);
+  --color-accent: var(--accent-primary);
+  --color-accent-hover: var(--accent-primary-hover);
+  --color-accent-active: var(--accent-primary-active);
+  --color-error: var(--status-error);
+  --color-confirmation: var(--status-confirmation);
+  --color-chrome-silver: var(--chrome-silver);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-body);
+
+  --radius-control: var(--radius-control);
+  --radius-media: var(--radius-media);
+}

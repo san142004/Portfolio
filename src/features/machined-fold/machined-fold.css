@@ -1,0 +1,134 @@
+﻿.machined-fold {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(12px, 1.7vw, 26px);
+  display: grid;
+  align-content: center;
+  gap: 14px;
+  border: 1px solid var(--surface-secondary);
+  background: var(--surface-canvas);
+}
+
+.machined-fold__viewport {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  min-inline-size: 0;
+  overflow: hidden;
+  background: #0d0f0e;
+  aspect-ratio: 4 / 5;
+}
+
+.machined-fold__poster {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.machined-fold__poster .machined-fold__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .machined-fold__poster .machined-fold__image {
+    object-position: center bottom;
+  }
+}
+
+.machined-fold__scene {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.machined-fold[data-mode="interactive"] .machined-fold__scene {
+  opacity: 1;
+  transition: opacity var(--duration-reveal) var(--ease-standard);
+}
+
+.machined-fold__bar {
+  display: flex;
+  min-block-size: 44px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: 8px;
+  row-gap: 4px;
+}
+
+.machined-fold__status {
+  flex: 1 1 130px;
+  color: var(--ink-muted);
+  font-size: 13px;
+  line-height: 1.25;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.machined-fold__controls {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+}
+
+.machined-fold__controls button[aria-pressed="true"] {
+  color: var(--accent-primary);
+  border-color: var(--accent-primary);
+}
+
+.machined-fold__controls button[aria-disabled="true"] {
+  cursor: default;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .machined-fold {
+    padding: 12px 18px 12px;
+    gap: 0;
+  }
+
+  .machined-fold__viewport {
+    justify-self: center;
+    width: min(100%, 408px);
+    aspect-ratio: 3 / 2;
+  }
+}
+
+@media (min-width: 1024px) {
+  .machined-fold__viewport {
+    aspect-ratio: 1;
+  }
+
+  .machined-fold__poster .machined-fold__image {
+    object-fit: contain;
+  }
+}
+
+@media (min-width: 1280px) {
+  .machined-fold {
+    min-height: 620px;
+    align-content: stretch;
+    grid-template-rows: 1fr 44px;
+    padding-block: 26px 20px;
+  }
+
+  .machined-fold__viewport {
+    align-self: center;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .machined-fold__scene {
+    transition: none;
+  }
+}
+
+@media (min-width: 1600px) {
+  .machined-fold {
+    min-height: 680px;
+  }
+}

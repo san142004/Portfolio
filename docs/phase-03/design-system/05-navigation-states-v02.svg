@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1420" viewBox="0 0 1440 1420" role="img">
+<title>Desktop and mobile navigation states v02 (390px and 320px fixed)</title>
+<rect x="0" y="0" width="1440" height="1420" fill="#101211"/>
+<text x="64" y="60" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="1.65">SANCHIT PAWAR / OBSIDIAN CHROME · NAVIGATION STATES V02</text>
+<text x="64" y="118" font-family="'Space Grotesk',system-ui,sans-serif" font-size="48" fill="#F4F2ED" font-weight="600" letter-spacing="-0.6">Navigation states</text>
+<text x="64" y="156" font-family="'Source Sans 3',system-ui,sans-serif" font-size="20" fill="#B3B9B1" font-weight="400">Fixes 390px wordmark clipping via compact Folded SP + enquiry label; adds 320px narrow wrap validation.</text>
+<rect x="64" y="186" width="1312" height="1" fill="#343B34"/>
+
+<text x="64" y="222" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="1.65">DESKTOP DEFAULT (1440PX)</text>
+<rect x="64" y="236" width="1312" height="80" fill="#1B1F1B"/>
+<text x="84" y="284" font-family="'Space Grotesk',system-ui,sans-serif" font-size="20" fill="#F4F2ED" font-weight="600">Sanchit Pawar</text>
+<text x="860" y="282" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#F4F2ED" font-weight="600">Work</text>
+<text x="944" y="282" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#F4F2ED" font-weight="600">Services</text>
+<text x="1037" y="282" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#F4F2ED" font-weight="600">About</text>
+<rect x="1166" y="252" width="185" height="48" rx="4" fill="#C7F36A"/><text x="1189" y="282" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#101211" font-weight="600">Discuss a project</text>
+
+<text x="64" y="346" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="1.65">DESKTOP ACTIVE + FOCUS + HOVER</text>
+<rect x="64" y="360" width="1312" height="80" fill="#1B1F1B"/>
+<text x="84" y="408" font-family="'Space Grotesk',system-ui,sans-serif" font-size="20" fill="#F4F2ED" font-weight="600">Sanchit Pawar</text>
+<text x="860" y="406" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#C7F36A" font-weight="600">Work</text>
+<rect x="860" y="416" width="37" height="2" fill="#C7F36A"/>
+<rect x="930" y="378" width="90" height="44" rx="4" fill="none" stroke="#C7F36A" stroke-width="2"/>
+<text x="944" y="406" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#F4F2ED" font-weight="600">Services</text>
+<text x="1037" y="406" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#F4F2ED" font-weight="600">About</text>
+<rect x="1166" y="376" width="185" height="48" rx="4" fill="#D7FF95"/><text x="1189" y="406" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#101211" font-weight="600">Discuss a project</text>
+
+<text x="64" y="470" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="1.65">DESKTOP SCROLLED / STICKY</text>
+<rect x="64" y="484" width="1312" height="68" fill="#101211" stroke="#343B34" stroke-width="1"/>
+<text x="84" y="525" font-family="'Space Grotesk',system-ui,sans-serif" font-size="20" fill="#F4F2ED" font-weight="600">Sanchit Pawar</text>
+<text x="860" y="523" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#C7F36A" font-weight="600">Work</text>
+<rect x="860" y="533" width="37" height="2" fill="#C7F36A"/>
+<text x="944" y="523" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#F4F2ED" font-weight="600">Services</text>
+<text x="1037" y="523" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#F4F2ED" font-weight="600">About</text>
+<rect x="1166" y="494" width="185" height="48" rx="4" fill="#C7F36A"/><text x="1189" y="524" font-family="'Source Sans 3',system-ui,sans-serif" font-size="17" fill="#101211" font-weight="600">Discuss a project</text>
+
+<rect x="64" y="592" width="1312" height="1" fill="#343B34"/>
+
+<text x="64" y="636" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="1.65">MOBILE 390PX CLOSED (NO CLIPPING)</text>
+<rect x="64" y="656" width="390" height="330" fill="#1B1F1B"/>
+<rect x="80" y="672" width="26" height="26" rx="4" fill="#101211"/><text x="86" y="690" font-family="'Space Grotesk',sans-serif" font-size="13" fill="#C7F36A" font-weight="700">SP</text>
+<text x="114" y="691" font-family="'Space Grotesk',system-ui,sans-serif" font-size="16" fill="#F4F2ED" font-weight="600">Sanchit Pawar</text>
+<rect x="262" y="666" width="90" height="44" rx="4" fill="#C7F36A"/><text x="281" y="694" font-family="'Source Sans 3',system-ui,sans-serif" font-size="15" fill="#101211" font-weight="600">Discuss</text>
+<rect x="362" y="666" width="76" height="44" rx="4" fill="none" stroke="#6D786B" stroke-width="1"/><text x="380" y="694" font-family="'Source Sans 3',system-ui,sans-serif" font-size="15" fill="#F4F2ED" font-weight="600">Menu</text>
+<rect x="80" y="724" width="358" height="1" fill="#343B34"/>
+<text x="80" y="760" font-family="'Source Sans 3',system-ui,sans-serif" font-size="13" fill="#B3B9B1" font-weight="600" letter-spacing="1">INDEPENDENT FRONTEND DEVELOPER</text>
+<text x="80" y="802" font-family="'Space Grotesk',system-ui,sans-serif" font-size="28" fill="#F4F2ED" font-weight="600" letter-spacing="-0.6">Frontend development</text>
+<text x="80" y="838" font-family="'Space Grotesk',system-ui,sans-serif" font-size="28" fill="#F4F2ED" font-weight="600" letter-spacing="-0.6">for agencies and</text>
+<text x="80" y="874" font-family="'Space Grotesk',system-ui,sans-serif" font-size="28" fill="#F4F2ED" font-weight="600" letter-spacing="-0.6">growing businesses.</text>
+
+<text x="504" y="636" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="1.65">MOBILE 390PX OPEN</text>
+<rect x="504" y="656" width="390" height="330" fill="#1B1F1B"/>
+<rect x="520" y="672" width="26" height="26" rx="4" fill="#101211"/><text x="526" y="690" font-family="'Space Grotesk',sans-serif" font-size="13" fill="#C7F36A" font-weight="700">SP</text>
+<text x="554" y="691" font-family="'Space Grotesk',system-ui,sans-serif" font-size="16" fill="#F4F2ED" font-weight="600">Sanchit Pawar</text>
+<rect x="702" y="666" width="90" height="44" rx="4" fill="#C7F36A"/><text x="721" y="694" font-family="'Source Sans 3',system-ui,sans-serif" font-size="15" fill="#101211" font-weight="600">Discuss</text>
+<rect x="802" y="666" width="76" height="44" rx="4" fill="none" stroke="#6D786B" stroke-width="1"/><text x="822" y="694" font-family="'Source Sans 3',system-ui,sans-serif" font-size="15" fill="#F4F2ED" font-weight="600">Close</text>
+<rect x="520" y="724" width="358" height="1" fill="#343B34"/>
+<text x="524" y="766" font-family="'Source Sans 3',system-ui,sans-serif" font-size="19" fill="#F4F2ED" font-weight="600">Work</text><rect x="520" y="782" width="358" height="1" fill="#343B34"/>
+<text x="524" y="822" font-family="'Source Sans 3',system-ui,sans-serif" font-size="19" fill="#F4F2ED" font-weight="600">Services</text><rect x="520" y="838" width="358" height="1" fill="#343B34"/>
+<text x="524" y="878" font-family="'Source Sans 3',system-ui,sans-serif" font-size="19" fill="#F4F2ED" font-weight="600">About</text><rect x="520" y="894" width="358" height="1" fill="#343B34"/>
+
+<text x="944" y="636" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="1.65">MOBILE 390PX KEYBOARD FOCUS</text>
+<rect x="944" y="656" width="390" height="330" fill="#1B1F1B"/>
+<rect x="960" y="672" width="26" height="26" rx="4" fill="#101211"/><text x="966" y="690" font-family="'Space Grotesk',sans-serif" font-size="13" fill="#C7F36A" font-weight="700">SP</text>
+<text x="994" y="691" font-family="'Space Grotesk',system-ui,sans-serif" font-size="16" fill="#F4F2ED" font-weight="600">Sanchit Pawar</text>
+<rect x="1142" y="666" width="90" height="44" rx="4" fill="#C7F36A"/><text x="1161" y="694" font-family="'Source Sans 3',system-ui,sans-serif" font-size="15" fill="#101211" font-weight="600">Discuss</text>
+<rect x="1237" y="661" width="86" height="54" rx="7" fill="none" stroke="#C7F36A" stroke-width="2"/>
+<rect x="1242" y="666" width="76" height="44" rx="4" fill="none" stroke="#6D786B" stroke-width="1"/><text x="1260" y="694" font-family="'Source Sans 3',system-ui,sans-serif" font-size="15" fill="#F4F2ED" font-weight="600">Menu</text>
+<rect x="960" y="724" width="358" height="1" fill="#343B34"/>
+<text x="960" y="760" font-family="'Source Sans 3',system-ui,sans-serif" font-size="13" fill="#B3B9B1" font-weight="600" letter-spacing="1">INDEPENDENT FRONTEND DEVELOPER</text>
+<text x="960" y="802" font-family="'Space Grotesk',system-ui,sans-serif" font-size="28" fill="#F4F2ED" font-weight="600" letter-spacing="-0.6">Frontend development</text>
+<text x="960" y="838" font-family="'Space Grotesk',system-ui,sans-serif" font-size="28" fill="#F4F2ED" font-weight="600" letter-spacing="-0.6">for agencies and</text>
+<text x="960" y="874" font-family="'Space Grotesk',system-ui,sans-serif" font-size="28" fill="#F4F2ED" font-weight="600" letter-spacing="-0.6">growing businesses.</text>
+
+<text x="64" y="1040" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="1.65">NARROW MOBILE 320PX TWO-ROW HEADER (FULL TOUCH TARGETS + ACCESSIBLE NAME)</text>
+<rect x="64" y="1060" width="320" height="290" fill="#1B1F1B"/>
+<rect x="80" y="1076" width="26" height="26" rx="4" fill="#101211"/><text x="86" y="1094" font-family="'Space Grotesk',sans-serif" font-size="13" fill="#C7F36A" font-weight="700">SP</text>
+<text x="114" y="1095" font-family="'Space Grotesk',system-ui,sans-serif" font-size="16" fill="#F4F2ED" font-weight="600">Sanchit Pawar</text>
+<rect x="292" y="1068" width="76" height="44" rx="4" fill="none" stroke="#6D786B" stroke-width="1"/><text x="310" y="1096" font-family="'Source Sans 3',system-ui,sans-serif" font-size="15" fill="#F4F2ED" font-weight="600">Menu</text>
+<rect x="80" y="1122" width="288" height="44" rx="4" fill="#C7F36A"/><text x="163" y="1150" font-family="'Source Sans 3',system-ui,sans-serif" font-size="15" fill="#101211" font-weight="600">Discuss a project</text>
+<rect x="80" y="1178" width="288" height="1" fill="#343B34"/>
+<text x="80" y="1212" font-family="'Source Sans 3',system-ui,sans-serif" font-size="12" fill="#B3B9B1" font-weight="600" letter-spacing="0.8">INDEPENDENT FRONTEND DEVELOPER</text>
+<text x="80" y="1248" font-family="'Space Grotesk',system-ui,sans-serif" font-size="24" fill="#F4F2ED" font-weight="600">Frontend development</text>
+<text x="80" y="1280" font-family="'Space Grotesk',system-ui,sans-serif" font-size="24" fill="#F4F2ED" font-weight="600">for agencies and</text>
+<text x="80" y="1312" font-family="'Space Grotesk',system-ui,sans-serif" font-size="24" fill="#F4F2ED" font-weight="600">growing businesses.</text>
+</svg>

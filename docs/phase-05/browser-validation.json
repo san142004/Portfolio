@@ -1,0 +1,169 @@
+{
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "h1": "Frontend development for agencies and growing businesses.",
+      "font": "\"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Source Sans 3\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "displayLoaded": true,
+      "bodyLoaded": true,
+      "art": "machined-fold-origin.avif",
+      "artTop": 184,
+      "actionBottom": 761,
+      "mail": "mailto:sanchitpawar53@gmail.com",
+      "canvas": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "h1": "Frontend development for agencies and growing businesses.",
+      "font": "\"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Source Sans 3\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "displayLoaded": true,
+      "bodyLoaded": true,
+      "art": "machined-fold-origin.avif",
+      "artTop": 208,
+      "actionBottom": 824,
+      "mail": "mailto:sanchitpawar53@gmail.com",
+      "canvas": false
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "overflow": false,
+      "h1": "Frontend development for agencies and growing businesses.",
+      "font": "\"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Source Sans 3\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "displayLoaded": true,
+      "bodyLoaded": true,
+      "art": "machined-fold-origin.avif",
+      "artTop": 148,
+      "actionBottom": 602,
+      "mail": "mailto:sanchitpawar53@gmail.com",
+      "canvas": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "h1": "Frontend development for agencies and growing businesses.",
+      "font": "\"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Source Sans 3\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "displayLoaded": true,
+      "bodyLoaded": true,
+      "art": "machined-fold-wide.avif",
+      "artTop": 558,
+      "actionBottom": 522,
+      "mail": "mailto:sanchitpawar53@gmail.com",
+      "canvas": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "h1": "Frontend development for agencies and growing businesses.",
+      "font": "\"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Source Sans 3\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "displayLoaded": true,
+      "bodyLoaded": true,
+      "art": "machined-fold-mobile.avif",
+      "artTop": 630,
+      "actionBottom": 594,
+      "mail": "mailto:sanchitpawar53@gmail.com",
+      "canvas": false
+    },
+    {
+      "width": 320,
+      "height": 860,
+      "overflow": false,
+      "h1": "Frontend development for agencies and growing businesses.",
+      "font": "\"Space Grotesk\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Source Sans 3\", system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+      "displayLoaded": true,
+      "bodyLoaded": true,
+      "art": "machined-fold-mobile.avif",
+      "artTop": 660,
+      "actionBottom": 632,
+      "mail": "mailto:sanchitpawar53@gmail.com",
+      "canvas": false
+    }
+  ],
+  "scene": {
+    "machinedFoldScene": "true",
+    "foldFrames": "2",
+    "foldTriangles": "1760",
+    "foldDrawCalls": "1",
+    "foldTextures": "3"
+  },
+  "pointerFrames": 16,
+  "idleFrames": 0,
+  "recordingFrames": 39,
+  "initialNetwork": [
+    {
+      "url": "http://127.0.0.1:4176/assets/images/machined-fold-origin.avif",
+      "status": 200,
+      "transfer": 15215
+    },
+    {
+      "url": "http://127.0.0.1:4176/",
+      "status": 200,
+      "transfer": 912
+    },
+    {
+      "url": "http://127.0.0.1:4176/assets/index-CUP7-OaM.css",
+      "status": 200,
+      "transfer": 7796
+    },
+    {
+      "url": "http://127.0.0.1:4176/assets/fonts/source-sans-3-latin.woff2",
+      "status": 200,
+      "transfer": 29192
+    },
+    {
+      "url": "http://127.0.0.1:4176/assets/fonts/space-grotesk-latin.woff2",
+      "status": 200,
+      "transfer": 22608
+    },
+    {
+      "url": "http://127.0.0.1:4176/assets/index-s8ClGUwk.js",
+      "status": 200,
+      "transfer": 91049
+    },
+    {
+      "url": "http://127.0.0.1:4176/assets/brand/folded-sp-monogram-v01.svg",
+      "status": 200,
+      "transfer": 605
+    },
+    {
+      "url": "http://127.0.0.1:4176/assets/images/machined-fold-origin.avif",
+      "status": 200,
+      "transfer": 15215
+    },
+    {
+      "url": "http://127.0.0.1:4176/assets/gsap-OWHkPl-m.js",
+      "status": 200,
+      "transfer": 27585
+    }
+  ],
+  "activationNetwork": [
+    {
+      "url": "http://127.0.0.1:4176/assets/scene-BDMpvwqy.js",
+      "status": 200,
+      "transfer": 184775
+    }
+  ],
+  "activationMs": 412,
+  "timing": {
+    "count": 35,
+    "medianRafMs": 16.7,
+    "p95RafMs": 66.9
+  },
+  "consoleErrors": [],
+  "contextLoss": true,
+  "repeatActivation": true,
+  "sceneReleasedOnRoute": true,
+  "axeScans": 0
+}

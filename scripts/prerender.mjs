@@ -1,46 +1,99 @@
-﻿import { mkdir, readFile, writeFile } from 'node:fs/promises'
+﻿import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
-import { build, loadEnv } from 'vite'
 import { pathToFileURL } from 'node:url'
+import { build, loadEnv } from 'vite'
 
 await build({
   build: { ssr: 'src/entry-server.tsx', outDir: '.ssr', emptyOutDir: true, copyPublicDir: false },
 })
+
 const { paths, render } = await import(pathToFileURL(resolve('.ssr/entry-server.js')).href)
 const template = await readFile('dist/index.html', 'utf8')
 const env = loadEnv('production', process.cwd())
-const configuredUrl = env.VITE_SITE_URL
-const base = configuredUrl ? new URL(configuredUrl).origin : ''
-const escape = value => value.replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char])
+const configuredOrigin = env.VITE_SITE_URL?.trim()
+  ? new URL(env.VITE_SITE_URL.trim()).origin
+  : ''
 
-for (const path of [...paths, '/404.html']) {
-  const page = render(path)
-  const url = base ? base + path : ''
-  const isMissing = path === '/404.html'
-  const title = isMissing ? 'Page unavailable — Sanchit Pawar' : page.title
-  const metadata = [
-    `<title>${escape(title)}</title>`,
-    `<meta name="description" content="${escape(page.description)}">`,
-    `<meta property="og:title" content="${escape(title)}">`,
-    `<meta property="og:description" content="${escape(page.description)}">`,
-    `<meta property="og:type" content="${path === '/' ? 'website' : 'article'}">`,
-  ]
-  if (path === '/') {
-    const profile = { '@context': 'https://schema.org', '@type': 'Person', name: 'Sanchit Pawar', jobTitle: 'Creative Frontend Developer', address: { '@type': 'PostalAddress', addressLocality: 'Thane', addressRegion: 'Maharashtra', addressCountry: 'IN' }, ...(base ? { url: base } : {}) }
-    metadata.push(`<script type="application/ld+json">${JSON.stringify(profile).replace(/</g, '\\u003c')}</script>`)
+const escapeHtml = (value) =>
+  String(value).replace(/[&<>"']/g, (char) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  })[char])
+
+try {
+  for (const path of [...paths, '/404.html']) {
+    const { html: appHtml, meta } = render(path)
+    const isMissing = path === '/404.html'
+    const title = meta.title ?? 'Sanchit Pawar — Independent Frontend Developer'
+    const description = meta.description ?? ''
+    const ogType = meta.ogType ?? 'website'
+    const ogImage = meta.ogImage
+      ? configuredOrigin && meta.ogImage.startsWith('/')
+        ? `${configuredOrigin}${meta.ogImage}`
+        : meta.ogImage
+      : ''
+
+    const headTags = [
+      `<title>${escapeHtml(title)}</title>`,
+      `<meta name="description" content="${escapeHtml(description)}" />`,
+      `<meta property="og:type" content="${escapeHtml(ogType)}" />`,
+      `<meta property="og:title" content="${escapeHtml(title)}" />`,
+      `<meta property="og:description" content="${escapeHtml(description)}" />`,
+    ]
+
+    if (ogImage) {
+      headTags.push(`<meta property="og:image" content="${escapeHtml(ogImage)}" />`)
+    }
+    if (meta.ogImageAlt) {
+      headTags.push(`<meta property="og:image:alt" content="${escapeHtml(meta.ogImageAlt)}" />`)
+    }
+    if (isMissing || meta.robots) {
+      headTags.push(`<meta name="robots" content="${escapeHtml(meta.robots ?? 'noindex')}" />`)
+    } else if (configuredOrigin) {
+      const canonicalUrl = `${configuredOrigin}${path}`
+      headTags.push(
+        `<link rel="canonical" href="${escapeHtml(canonicalUrl)}" />`,
+        `<meta property="og:url" content="${escapeHtml(canonicalUrl)}" />`,
+      )
+    }
+    if (meta.structuredData) {
+      const jsonLd = JSON.stringify(meta.structuredData).replace(/</g, '\\u003c')
+      headTags.push(
+        `<script id="portfolio-structured-data" type="application/ld+json">${jsonLd}</script>`,
+      )
+    }
+
+    const normalizedRoute = isMissing ? '/404' : path.replace(/\/+$/, '') || '/'
+    const outputPath = isMissing ? 'dist/404.html' : `dist${path}index.html`
+    const documentHtml = template
+      .replace(/<!--page-meta-->[\s\S]*?<!--\/page-meta-->/, () => headTags.join('\n    '))
+      .replace(
+        '<div id="root"></div>',
+        () => `<div id="root" data-prerender-path="${escapeHtml(normalizedRoute)}">${appHtml}</div>`,
+      )
+
+    await mkdir(dirname(outputPath), { recursive: true })
+    await writeFile(outputPath, documentHtml)
+    console.log(`Prerendered ${outputPath}`)
   }
-  if (isMissing) metadata.push('<meta name="robots" content="noindex">')
-  else if (url) metadata.push(`<link rel="canonical" href="${escape(url)}">`, `<meta property="og:url" content="${escape(url)}">`)
-  if (base && path === '/work/royal-regency-suites/') metadata.push(`<meta property="og:image" content="${escape(base)}/marina-illustration.jpg">`)
 
-  const output = isMissing ? 'dist/404.html' : `dist${path}index.html`
-  const html = template.replace(/<!--page-meta-->[\s\S]*?<!--\/page-meta-->/, () => metadata.join('\n    '))
-    .replace('<div id="root"></div>', () => `<div id="root">${page.html}</div>`)
-  await mkdir(dirname(output), { recursive: true })
-  await writeFile(output, html)
-}
-await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\n${base ? `Sitemap: ${base}/sitemap.xml\n` : ''}`)
-if (base) {
-  const entries = paths.map(path => `  <url><loc>${escape(base + path)}</loc></url>`).join('\n')
-  await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`)
+  await writeFile(
+    'dist/robots.txt',
+    `User-agent: *\nAllow: /\n${configuredOrigin ? `Sitemap: ${configuredOrigin}/sitemap.xml\n` : ''}`,
+  )
+
+  if (configuredOrigin) {
+    const entries = paths
+      .map((path) => `  <url><loc>${escapeHtml(`${configuredOrigin}${path}`)}</loc></url>`)
+      .join('\n')
+    await writeFile(
+      'dist/sitemap.xml',
+      `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`,
+    )
+  }
+} finally {
+  await rm(resolve('.ssr'), { recursive: true, force: true })
 }
